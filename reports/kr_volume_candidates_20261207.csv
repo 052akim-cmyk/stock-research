@@ -1,0 +1,6 @@
+﻿ticker,name,market,date,open,high,low,close,volume,volume_multiple_20d,turnover_krw,turnover_source,change_pct,close_location_pct,upper_wick_pct,history_sessions
+131760,파인텍,KOSDAQ,2026-12-07,1645.0,1838.0,1402.0,1516.0,4161164,20.9,6308324624,estimated_close_times_volume,2.85,26.1,44.3,20
+236200,슈프리마,KOSDAQ,2026-12-07,61600.0,66700.0,60300.0,60600.0,194746,5.59,11801607600,estimated_close_times_volume,0.83,4.7,79.7,20
+030960,양지사,KOSDAQ,2026-12-07,5480.0,6400.0,5450.0,5790.0,3672294,5.37,21262582260,estimated_close_times_volume,2.84,35.8,64.2,20
+232830,아이티센피엔에스,KOSDAQ,2026-12-07,3560.0,3980.0,3490.0,3630.0,1769730,4.68,6424119900,estimated_close_times_volume,1.97,28.6,71.4,20
+056360,코위버,KOSDAQ,2026-12-07,8000.0,8360.0,7460.0,8040.0,1239400,4.06,9964776000,estimated_close_times_volume,2.81,64.4,35.6,20
