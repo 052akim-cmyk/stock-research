@@ -1,0 +1,9 @@
+﻿ticker,name,market,date,open,high,low,close,volume,volume_multiple_20d,turnover_krw,turnover_source,change_pct,close_location_pct,upper_wick_pct,history_sessions
+206560,덱스터,KOSDAQ,2026-12-08,1885.0,2615.0,1600.0,2110.0,4036321,17.77,8516637310,estimated_close_times_volume,1.44,50.2,49.8,20
+058860,KTis,KOSPI,2026-12-08,2650.0,2910.0,2645.0,2740.0,2152056,17.01,5896633440,estimated_close_times_volume,2.81,35.8,64.2,20
+053300,한국정보인증,KOSDAQ,2026-12-08,11020.0,11920.0,10310.0,11000.0,32122409,13.12,353346499000,estimated_close_times_volume,0.55,42.9,55.9,20
+002020,코오롱,KOSPI,2026-12-08,19090.0,21800.0,18650.0,20950.0,250609,6.51,5250258550,estimated_close_times_volume,0.96,73.0,27.0,20
+041020,폴라리스오피스,KOSDAQ,2026-12-08,3430.0,3465.0,3100.0,3340.0,5669335,5.91,18935578900,estimated_close_times_volume,2.93,65.8,9.6,20
+004800,효성,KOSPI,2026-12-08,147300.0,161000.0,145300.0,149900.0,102760,4.09,15403724000,estimated_close_times_volume,1.28,29.3,70.7,20
+006345,대원전선우,KOSPI,2026-12-08,10060.0,12260.0,9870.0,10500.0,992176,3.9,10417848000,estimated_close_times_volume,1.74,26.4,73.6,20
+158430,아톤,KOSDAQ,2026-12-08,8720.0,9590.0,8180.0,9170.0,14347399,3.18,131565648830,estimated_close_times_volume,0.0,70.2,29.8,20
